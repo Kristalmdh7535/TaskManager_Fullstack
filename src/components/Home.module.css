@@ -1,0 +1,11 @@
+.container {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #f7fafc, #edf2f7);
+  padding: 2rem 1rem;
+}
+
+.card {
+  max-width: 800px;
+  margin: 0 auto;
+  background: transparent;
+}
